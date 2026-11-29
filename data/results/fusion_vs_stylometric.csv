@@ -1,0 +1,15 @@
+family,stylometric_neural,fusion,fusion_gain,p,significant,condition
+BigScience,0.479,0.4898,0.0108,0.1293,False,In-distribution
+EleutherAI,0.938,0.914,-0.024,0.1592,False,In-distribution
+FLAN-T5,0.1811,0.1903,0.0092,0.2829,False,In-distribution
+GLM-130B,0.8033,0.8468,0.0435,0.0196,False,In-distribution
+LLaMA,0.7527,0.8145,0.0618,0.006,True,In-distribution
+OPT,0.854,0.8422,-0.0118,0.0248,False,In-distribution
+OpenAI GPT,0.6462,0.7134,0.0672,0.0042,True,In-distribution
+BigScience,0.4562,0.4687,0.0125,0.0294,False,LOFO
+EleutherAI,0.9402,0.863,-0.0773,0.0483,False,LOFO
+FLAN-T5,0.1118,0.136,0.0242,0.0056,True,LOFO
+GLM-130B,0.8065,0.8472,0.0407,0.003,True,LOFO
+LLaMA,0.6625,0.6486,-0.0139,0.6364,False,LOFO
+OPT,0.6442,0.4535,-0.1907,0.0026,True,LOFO
+OpenAI GPT,0.3576,0.3802,0.0226,0.0171,False,LOFO

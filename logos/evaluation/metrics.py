@@ -1,6 +1,6 @@
 import numpy as np
 from sklearn.metrics import roc_auc_score
-from scipy.stats import ttest_ind
+from scipy.stats import ttest_ind, ttest_rel
 
 
 def calibrate_threshold(scores, labels, target_fpr=0.01):
@@ -51,3 +51,7 @@ def cohens_d(values, labels):
 
 def welch_p(a, b):
     return ttest_ind(a, b, equal_var=False).pvalue
+
+
+def paired_p(a, b):
+    return ttest_rel(a, b).pvalue
