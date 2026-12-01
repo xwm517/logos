@@ -1,4 +1,4 @@
-"""Binoculars (Hans et al., 2024), reference [14].
+"""Binoculars (Hans et al., 2024).
 
 Ported from the authors' official implementation at
 https://github.com/ahans30/Binoculars (Apache 2.0). The scoring code in

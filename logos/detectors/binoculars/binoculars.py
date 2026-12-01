@@ -1,4 +1,4 @@
-"""Binoculars, from the authors' own released code [14].
+"""Binoculars, from the authors' own released code (Hans et al., 2024).
 
 Copied from github.com/ahans30/Binoculars (Apache 2.0). The scoring maths is
 theirs, unchanged. Appendix D records the two changes needed to run it under

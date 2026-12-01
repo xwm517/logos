@@ -90,8 +90,9 @@ def sentence_length_stats(sentence_lengths):
 
 def mattr(words, window=MATTR_WINDOW):
     """
-    Moving-average type-token ratio [60], computed by the rapid algorithm in
-    that paper. Expects words already lowercased. Window choice: Appendix D.
+    Moving-average type-token ratio (Covington and McFall, 2010), computed
+    by the rapid algorithm in that paper. Expects words already lowercased.
+    Window choice: Appendix D.
     """
     if not words:
         return 0.0
@@ -181,9 +182,10 @@ def contraction_rate(words):
 
 def flesch_reading_ease(words, sentence_count):
     """
-    Flesch reading ease in the form given in [63]. Not a proportion: it runs
-    from about -100 to +120 and is deliberately not clamped. Appendix D records
-    how this implementation compares with Flesch's own published scores.
+    Flesch reading ease in the form given by Flesch (1948). Not a
+    proportion: it runs from about -100 to +120 and is deliberately not
+    clamped. Appendix D records how this implementation compares with
+    Flesch's own published scores.
     """
     if not words or sentence_count == 0:
         return 0.0
